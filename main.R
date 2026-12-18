@@ -5,7 +5,7 @@
 ##############################################
 
 # The code here recreates the analysis in the paper. 
-# Data must first be downloaded from zenodo and saved in the data folder in this repository.
+# Data must first be downloaded from zenodo (10.5281/zenodo.13286671) and saved in the data folder in this repository.
 
 ## load packages
 library(INLA)
@@ -57,6 +57,7 @@ heatmaps(shapefile = shapefile, pathogen = "zikv", data_type = "exp_resid")
 ## choose the pathogen (zikv, chikv, denv)
 pathogen <- "zikv"
 ## choose data type (exp_resid, exp_report, resid, report which specify how the municipality is assigned - see README)
+## use the data type 'lab_exp_resid'  if running the second sensitivity using only laboratory confirmed cases
 data_type <- "exp_resid"
 
 ## read in data
